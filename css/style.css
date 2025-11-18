@@ -1,0 +1,147 @@
+*{
+  font-family: "Inter", sans-serif;
+}
+
+
+
+main{
+    background-color: #d5dae0;
+}
+
+.content span{
+    color: #6f9fd9;
+}
+.content h1{
+    color: #2F327D;
+}
+.content{
+    max-width: 90%;
+}
+
+.image img{
+    border-radius: 6px;
+}
+
+.box-titel{
+    color: #000000;
+}
+
+.box img{
+      border-radius: 12px;
+     
+
+}
+
+.box{
+     position: relative;
+}
+.box .btn{
+    position: absolute;
+    color: #000000;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 8px;
+    
+    width: 120px;
+    height: 40px;
+    bottom: 20px;
+    left: 30%;
+
+
+} 
+
+.box button{
+    border: none;
+    background-color: inherit;
+}
+
+
+/* star of blog-sectoin */
+
+.blog-sectoin{
+    background-color: #979797;
+    opacity: 75%;
+}
+
+
+
+.bg-box{
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    border-radius: 10px;
+    
+}
+
+
+.bg-box .line-color{
+    color: #404287;
+    padding-block: 10px;
+}
+
+.bg-box .nav-item {
+    list-style: none;
+}
+.icons{
+    padding-left: 0%;
+}
+.icons button{
+    border: none;
+    background-color: #49BBBD;
+}
+
+.context{
+     background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+footer{
+    background-color: #252641;
+    color: #fff;
+}
+
+.title-1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;                /* line thickness */
+    height: 100%;              /* full height of the text */
+    background-color: rgba(255,255,255,0.3); /* line color */
+}
+
+.btns-foot input{
+    background-color: inherit;
+    width: 15%;
+    height: 40px;
+    border-radius:12px;
+    border: 1px solid #cdcee3  ;
+    color: #979797;
+    
+}
+
+.ft-co{
+    color: #B2B3CF;
+}
+
+.di-1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;                /* line thickness */
+    height: 40%;              /* full height of the text */
+    background-color: rgba(255,255,255,0.3); /* line color */
+}
+
+.di-2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;                /* line thickness */
+    height: 40%;              /* full height of the text */
+    background-color: rgba(255,255,255,0.3); /* line color */
+}
