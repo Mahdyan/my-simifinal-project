@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.back-grund{
+    background-image: url(../image/backgrund\ image.jpg);
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+}
+
+/* star of sectoin main */
+
+main h1{
+    font-size: 35px;
+    margin-top: 30px;
+    
+    color: #2F327D;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+main p{
+    font-size: 20px;
+    margin-top: 20px;
+    color: #555;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btns button{
+    margin-block: 20px;
+
+    padding: 10px 15px;
+    font-size: 18px;
+    color: #696984;
+    background-color: #9DCCFF;
+    border: none;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+    .date button{
+    border: none;
+    padding: 10px;
+    margin-right: 10px;
+    font-size: 20px;
+    border: 1px solid #2F327D;
+    border-radius: 8px;
+    width: 262px;
+    background-color:inherit;
+    color: blue;
+
+}
+.first-box{
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.2);
+}
+
+.cards-1 i{
+    font-size: 40px;
+    color: #2F327D;
+    
+}
+
+.cards-1 {
+    margin-top: 15px;
+    border: #555 1px solid;
+    border-radius: 8px;
+    padding: 5px;
+    ;
+}
+
+.scound-box-1{
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.2);
+    background-color: #cedcea;
+    border-radius: 8px;
+}
+
+.favourite-course{
+    background-color: #9DCCFF;
+}
+
+.card-icon{
+background-color: #9DCCFF;
+width: 70px;
+height: 70px;
+border-radius: 8px;
+margin: auto;
+}
+
+
+.card-icon i{
+    color: #2F327D;
+    text-align: center;
+    
+}
+
+.card{
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.2);
+}
+
+.offer-box{
+    background-image: url(../image/content-img.png);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+        border-radius: 12px;
+
+}
+
+.card-icon-2{
+background-color: red;
+width: 70px;
+height: 70px;
+border-radius: 8px;
+}
+
+.overlay{
+     background: rgba(0,0,0,0.5);
+         border-radius: 12px;
+
+}
+
+
+
+
+/* Start of sectoin footer */
+
+
+footer{
+    background-color: #252641;
+    color: #fff;
+}
+
+.title-1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;                /* line thickness */
+    height: 100%;              /* full height of the text */
+    background-color: rgba(255,255,255,0.3); /* line color */
+}
+
+.btns-foot input{
+    background-color: inherit;
+    width: 15%;
+    height: 40px;
+    border-radius:12px;
+    border: 1px solid #cdcee3  ;
+    color: #979797;
+    
+}
+
+.ft-co{
+    color: #B2B3CF;
+}
+
+.di-1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;                /* line thickness */
+    height: 40%;              /* full height of the text */
+    background-color: rgba(255,255,255,0.3); /* line color */
+}
+
+.di-2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;                /* line thickness */
+    height: 40%;              /* full height of the text */
+    background-color: rgba(255,255,255,0.3); /* line color */
+}
